@@ -17,7 +17,7 @@ const projects = [
   {
     title: "Banking App",
     image: s2,
-    link: "https://drive.google.com/file/d/1OD0JLDT1IPvSxBNJU7-CGNr-N4FQqiOj/view",
+    link: "https://github.com/DarshanPawar21/React-JS/tree/main/banking-app",
     text: "A full-stack banking app to manage accounts, transactions, and loans — with secure, role-based access."
   },
   {
