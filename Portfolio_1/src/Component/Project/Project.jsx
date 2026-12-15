@@ -11,7 +11,7 @@ const projects = [
   {
     title: "HRMS",
     image: s6,
-    link: "https://drive.google.com/file/d/14tLbJCI6QasGYIoC_J1W3ajFagb4LhoE/view",
+    link: "https://github.com/DarshanPawar21/React-JS/tree/main/MS-Pr",
     text: "A full-stack HRMS to manage employees, attendance, payroll, and leave — all from one centralized dashboard."
   },
   {
